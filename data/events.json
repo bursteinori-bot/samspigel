@@ -1,68 +1,12 @@
 {
   "meta": {
-    "last_updated": "2027-01-01T19:28:21.081792+00:00",
-    "total_events": 72,
+    "last_updated": "2027-01-02T00:59:25.758794+00:00",
+    "total_events": 68,
     "source": "Yedion ICS"
   },
   "events": [
     {
-      "uid": "1ef7418e-2ae4-4415-a850-cfbe099d6115",
-      "title": "עושים סצינות - מתקדמים הדיה יעל",
-      "course_key": "scenes",
-      "type": "workshop",
-      "start": "2026-12-02T10:00:00",
-      "end": "2026-12-02T11:30:00",
-      "duration_min": 90,
-      "location": "",
-      "status": "confirmed",
-      "is_allday": false,
-      "group": "both",
-      "lesson_number": 1
-    },
-    {
-      "uid": "959c8124-090b-4cc0-8667-94289178df55",
-      "title": "פיתוח סידרה ברגר ניר",
-      "course_key": null,
-      "type": "workshop",
-      "start": "2026-12-02T11:45:00",
-      "end": "2026-12-02T13:15:00",
-      "duration_min": 90,
-      "location": "",
-      "status": "confirmed",
-      "is_allday": false,
-      "group": "both",
-      "lesson_number": null
-    },
-    {
-      "uid": "e236c563-9043-4aa9-90e8-1520907a2e98",
-      "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
-      "course_key": null,
-      "type": "lecture",
-      "start": "2026-12-02T14:00:00",
-      "end": "2026-12-02T16:00:00",
-      "duration_min": 120,
-      "location": "",
-      "status": "confirmed",
-      "is_allday": false,
-      "group": "both",
-      "lesson_number": null
-    },
-    {
-      "uid": "ca009782-144c-496d-b0c5-d8f053e23c8c",
-      "title": "סדנת השראה קידר דקלה",
-      "course_key": null,
-      "type": "workshop",
-      "start": "2026-12-02T16:30:00",
-      "end": "2026-12-02T18:45:00",
-      "duration_min": 135,
-      "location": "",
-      "status": "confirmed",
-      "is_allday": false,
-      "group": "both",
-      "lesson_number": null
-    },
-    {
-      "uid": "e90a2be7-cb51-45e1-8c60-ecb33d3bd7c8",
+      "uid": "e12628a2-14c9-4dfb-96f5-2f390092ba25",
       "title": "חנוכה - אין לימודים",
       "course_key": null,
       "type": "special",
@@ -76,7 +20,7 @@
       "lesson_number": null
     },
     {
-      "uid": "535b1a4c-45b5-4131-822b-0d04861410a1",
+      "uid": "407c6c81-9e56-42a2-917e-bd3ddb0d4559",
       "title": "חנוכה - אין לימודים",
       "course_key": null,
       "type": "special",
@@ -90,7 +34,7 @@
       "lesson_number": null
     },
     {
-      "uid": "e364981e-b038-4d7e-bafa-cfe60e0840b9",
+      "uid": "012af40c-8bde-44df-a4da-d16645751af9",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "special",
@@ -104,7 +48,7 @@
       "lesson_number": null
     },
     {
-      "uid": "e5b91f46-7f40-4161-a38d-218392c6aa33",
+      "uid": "20f7c407-74b2-42aa-82c4-04554c2e9bf7",
       "title": "חנוכה - אין לימודים",
       "course_key": null,
       "type": "special",
@@ -118,7 +62,7 @@
       "lesson_number": null
     },
     {
-      "uid": "27d72ce5-38e5-4617-b42b-5a69e0984e70",
+      "uid": "1a5ea6b0-28ec-4839-992a-25c202acbdb9",
       "title": "פרק ראשון בסדרה יהלום גיורא",
       "course_key": null,
       "type": "lecture",
@@ -132,7 +76,7 @@
       "lesson_number": null
     },
     {
-      "uid": "bb970f4e-ad3c-407e-b1d2-c5f6b233ef7e",
+      "uid": "a3b64327-36ea-4c83-a333-96e7658f355a",
       "title": "חנוכה - אין לימודים",
       "course_key": null,
       "type": "special",
@@ -146,7 +90,7 @@
       "lesson_number": null
     },
     {
-      "uid": "9aa59e50-aef9-4902-9a76-1a5d1708cd11",
+      "uid": "96862c7b-4ea7-43c2-ac66-cf3aa263df3c",
       "title": "פרק ראשון בסדרה יהלום גיורא",
       "course_key": null,
       "type": "lecture",
@@ -160,7 +104,7 @@
       "lesson_number": null
     },
     {
-      "uid": "5329df19-0245-44a3-a19c-a1f1264b2553",
+      "uid": "47067c78-09dc-47d9-93fb-01faa3bcea15",
       "title": "חנוכה - אין לימודים",
       "course_key": null,
       "type": "special",
@@ -174,7 +118,7 @@
       "lesson_number": null
     },
     {
-      "uid": "eb7e1b9f-23e2-4d39-a632-01cf92266c1a",
+      "uid": "9cade380-d84a-4014-b938-3c45492936c6",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -188,7 +132,7 @@
       "lesson_number": null
     },
     {
-      "uid": "9c0321c2-5d75-4f9d-b169-33a10b07d91a",
+      "uid": "c367aa02-5889-49ce-abc8-c06fbfa732ae",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -202,7 +146,7 @@
       "lesson_number": null
     },
     {
-      "uid": "8f90b250-f8c4-4d24-8e21-3b0013110ef6",
+      "uid": "74649fc4-81fa-4c20-acc1-ec60c98670b7",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -216,7 +160,7 @@
       "lesson_number": 1
     },
     {
-      "uid": "4d9dbf62-6c0e-4cec-8d79-49c5db80045c",
+      "uid": "020ee461-4e7e-426f-9792-11f8ba4490bf",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -230,7 +174,7 @@
       "lesson_number": null
     },
     {
-      "uid": "555e2561-821a-4ed7-bb2e-085ba0891f34",
+      "uid": "78783e04-faa0-4ec7-88f6-ed4c8c806660",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -241,10 +185,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 2
+      "lesson_number": 1
     },
     {
-      "uid": "7c456c67-f2e5-47ec-9df5-f95f737cbe95",
+      "uid": "47cfecce-4f09-49d6-97ed-300a1aeea326",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -258,7 +202,7 @@
       "lesson_number": null
     },
     {
-      "uid": "713d3a3c-941c-4de2-96d8-2e5f70c2a96d",
+      "uid": "ec9cc457-d0be-44e0-9bd6-f17528f31239",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -272,7 +216,7 @@
       "lesson_number": null
     },
     {
-      "uid": "0266c4dd-7096-405c-b3ca-fa6a978fe1c3",
+      "uid": "6271fd8b-ab42-4d3f-93e5-93a2854365be",
       "title": "סדנת השראה קידר דקלה",
       "course_key": null,
       "type": "workshop",
@@ -286,7 +230,7 @@
       "lesson_number": null
     },
     {
-      "uid": "74c6a39d-853c-426f-bb73-181101ef00dc",
+      "uid": "3ace714d-d678-48ef-aac5-b476e15558f9",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -300,7 +244,7 @@
       "lesson_number": null
     },
     {
-      "uid": "3bd2a64e-4f15-4f03-af15-8ddaa0a94a5f",
+      "uid": "b2e00030-a136-4c10-b6b3-fe076a5169f2",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -314,7 +258,7 @@
       "lesson_number": null
     },
     {
-      "uid": "a5698251-6efc-4726-9ade-0c8c739d8841",
+      "uid": "05c84f78-383e-412f-8aa7-ae70c435bd55",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -328,7 +272,7 @@
       "lesson_number": 2
     },
     {
-      "uid": "f9a8b333-f446-404e-889c-f2169a6db24e",
+      "uid": "c093dbf2-2f23-47d7-9498-f4c8117409d3",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -342,7 +286,7 @@
       "lesson_number": null
     },
     {
-      "uid": "1f825363-2beb-4eea-8b78-56afd6a25653",
+      "uid": "6757d721-1cc2-4a4b-83f9-139010fc30a2",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -353,10 +297,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 3
+      "lesson_number": 2
     },
     {
-      "uid": "1c61f818-9725-4db8-a184-8a55465886f4",
+      "uid": "a53dbcbf-47f1-4d1d-91fc-7af5e76ffdf1",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -370,7 +314,7 @@
       "lesson_number": null
     },
     {
-      "uid": "79042366-87ca-4fcc-a5e4-4393dcbb638d",
+      "uid": "a1c9c821-af7d-442e-a5df-690a71616e1e",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -384,7 +328,7 @@
       "lesson_number": null
     },
     {
-      "uid": "b9595c35-66a7-4cbf-8160-0ca0d84efa38",
+      "uid": "1b647869-da6c-427c-9755-560b309e2844",
       "title": "סדנת השראה קידר דקלה",
       "course_key": null,
       "type": "workshop",
@@ -398,7 +342,7 @@
       "lesson_number": null
     },
     {
-      "uid": "1d76f4f0-0ac1-4400-a64c-946e2a454ec9",
+      "uid": "282f5c28-27dc-4f46-a7e2-f5c8d8c35118",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "special",
@@ -412,7 +356,7 @@
       "lesson_number": null
     },
     {
-      "uid": "643ccd1a-9316-49e2-be29-57a5a078596f",
+      "uid": "5452e318-bd07-4c75-8d4b-b7f674f4e134",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -426,7 +370,7 @@
       "lesson_number": null
     },
     {
-      "uid": "cc3cc98a-77ee-4a19-8897-a95c588b1665",
+      "uid": "cf50894b-52c6-4b65-9be8-1bacfce66481",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -440,7 +384,7 @@
       "lesson_number": null
     },
     {
-      "uid": "1495570d-829d-421b-9c24-84102c1d4acf",
+      "uid": "33322854-5c40-4a80-96c2-582ae36662ab",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -454,7 +398,7 @@
       "lesson_number": 3
     },
     {
-      "uid": "ef364b61-a1ee-4ad0-858d-941ef0a200b7",
+      "uid": "cfeb038c-c27c-4122-9124-0995c9778329",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -468,7 +412,7 @@
       "lesson_number": null
     },
     {
-      "uid": "27ec8b3c-a95e-4ca2-9af2-86885e97794a",
+      "uid": "bac075d1-3498-44b6-8800-52d692f9dd94",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -479,10 +423,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 4
+      "lesson_number": 3
     },
     {
-      "uid": "7d7726f3-236f-48c6-87f0-5368be666953",
+      "uid": "6d67f48d-45f8-414d-b771-0b81a9aaaceb",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -496,7 +440,7 @@
       "lesson_number": null
     },
     {
-      "uid": "ecdf5063-73ec-4bcb-9c35-abb97cbc4bb5",
+      "uid": "efb91bfa-b5d9-4616-ae5e-941f3d6631cd",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -510,7 +454,7 @@
       "lesson_number": null
     },
     {
-      "uid": "6f21680a-a031-4a03-8a08-5800df527f03",
+      "uid": "d15e2f30-cb29-4dde-aa97-b256c62f6b60",
       "title": "סדנת השראה קידר דקלה ** השיעור מבוטל **",
       "course_key": null,
       "type": "workshop",
@@ -524,7 +468,7 @@
       "lesson_number": null
     },
     {
-      "uid": "8c3c2ce3-f869-47b7-8d98-af142e08562b",
+      "uid": "315663f6-db05-4dc1-a95b-2f068aedef31",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -538,7 +482,7 @@
       "lesson_number": null
     },
     {
-      "uid": "b4442e68-365b-472b-b9c5-aea38d17a6e6",
+      "uid": "981c70f2-986b-4ea4-b3e9-8921cb3a0c4d",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -552,7 +496,7 @@
       "lesson_number": null
     },
     {
-      "uid": "19cbd84a-2e50-4cbf-a6ac-8129670c4878",
+      "uid": "40fe31b1-14d1-49a6-b8b3-11a2da3d972b",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -566,7 +510,7 @@
       "lesson_number": 4
     },
     {
-      "uid": "eefbe6bd-6198-478a-ab3e-95c971ece16d",
+      "uid": "c452e4e6-1191-48b7-a5aa-b29bea8c723c",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -580,7 +524,7 @@
       "lesson_number": null
     },
     {
-      "uid": "6bb4d38d-09da-4701-8e9d-be06d56655ca",
+      "uid": "039efd64-664a-470b-aa56-2de9dafabfb0",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -591,10 +535,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 5
+      "lesson_number": 4
     },
     {
-      "uid": "4962fe7a-4450-445e-864f-0c8b0094f907",
+      "uid": "90163940-0967-44a1-b4e5-e0ea0472b818",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -608,7 +552,7 @@
       "lesson_number": null
     },
     {
-      "uid": "75718dc1-2a7c-48d9-8ea1-4f0d6b011070",
+      "uid": "49f501e8-7b7b-4944-975b-fdb370e51c31",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -622,7 +566,7 @@
       "lesson_number": null
     },
     {
-      "uid": "5bdf58ec-25b5-4f3d-b723-132d6890ad34",
+      "uid": "8ec0940b-be9a-43dd-8faa-da42def2eecb",
       "title": "סדנת השראה קידר דקלה",
       "course_key": null,
       "type": "workshop",
@@ -636,7 +580,7 @@
       "lesson_number": null
     },
     {
-      "uid": "31d3bdb5-2d1a-433a-8866-ec6a6f903365",
+      "uid": "514456fd-1d28-4ca0-bf71-e16139cf13e8",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -650,7 +594,7 @@
       "lesson_number": null
     },
     {
-      "uid": "a8edccb3-5647-4663-98a5-0b8ec3515e41",
+      "uid": "193889fe-daf2-4ab1-95d2-cb6a48de9150",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -664,7 +608,7 @@
       "lesson_number": null
     },
     {
-      "uid": "25528fc5-1073-4343-8d02-7b0f1f629640",
+      "uid": "2ff7c9d8-a5f1-489e-89ae-a11c6c9340a0",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -678,7 +622,7 @@
       "lesson_number": 5
     },
     {
-      "uid": "7d058b7b-a461-4db0-ac5d-e6633d1d6efa",
+      "uid": "50945238-6f11-44e6-9a36-87e137fa6921",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -692,7 +636,7 @@
       "lesson_number": null
     },
     {
-      "uid": "df7da2ff-1652-4aca-bca7-348fd89f2f7b",
+      "uid": "7892fede-f17c-4645-84d6-56a336ff8d82",
       "title": "יום הולדת שמח",
       "course_key": null,
       "type": "special",
@@ -706,7 +650,7 @@
       "lesson_number": null
     },
     {
-      "uid": "ea8506d9-1739-4c24-b71b-7c7986b63ada",
+      "uid": "58960a53-6c46-45a4-81eb-308a5c0abb12",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -717,10 +661,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 6
+      "lesson_number": 5
     },
     {
-      "uid": "6fd35e37-0d8c-4922-b5ba-901ae5f19178",
+      "uid": "0b285ca2-14e5-443c-8ffe-ab70ceec5107",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -734,7 +678,7 @@
       "lesson_number": null
     },
     {
-      "uid": "fc74b0a5-b240-4b9d-a0b8-80acc02cd94e",
+      "uid": "c59dc66b-219a-47ab-a313-27655e5722b7",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -748,7 +692,7 @@
       "lesson_number": null
     },
     {
-      "uid": "70f91ef1-e2c6-472b-98a3-16462b5fd6ba",
+      "uid": "1881521c-bf67-4cf3-9c0c-6963a69ceeaf",
       "title": "סדנת השראה קידר דקלה",
       "course_key": null,
       "type": "workshop",
@@ -762,7 +706,7 @@
       "lesson_number": null
     },
     {
-      "uid": "975be0fb-6031-4e81-aa40-061ebf15df78",
+      "uid": "0fa762cd-004e-4467-8b0f-f1a0f53382cc",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -776,7 +720,7 @@
       "lesson_number": null
     },
     {
-      "uid": "7efd74bc-2c26-45e8-a545-53b265a25e4a",
+      "uid": "dd207a0c-af18-47f9-80f0-8807538d3f18",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -790,7 +734,7 @@
       "lesson_number": null
     },
     {
-      "uid": "9afb6538-2602-4191-a032-e884aad71074",
+      "uid": "c292cd56-815c-4a6e-bd55-baa5b2a4ae6b",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -804,7 +748,7 @@
       "lesson_number": 6
     },
     {
-      "uid": "4f07d92f-ee38-4c52-8941-95250cf609a8",
+      "uid": "ed1157ea-ac5c-4970-8355-5aa44258ad95",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -818,7 +762,7 @@
       "lesson_number": null
     },
     {
-      "uid": "c97ae208-14c1-4d58-9b92-7c6c6fa45979",
+      "uid": "05f3d725-1924-4aaa-bd7f-a05d57dd92fb",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -829,10 +773,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 7
+      "lesson_number": 6
     },
     {
-      "uid": "6c3a8708-26d9-4825-a9bf-6cae003622ac",
+      "uid": "88e4ea54-b757-43f7-9a9e-03d253b840bf",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -846,7 +790,7 @@
       "lesson_number": null
     },
     {
-      "uid": "3c630bb9-0538-44a6-9670-6539a53dd0ce",
+      "uid": "0432af33-4713-4ae7-9b17-66fd3c72ce54",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -860,7 +804,7 @@
       "lesson_number": null
     },
     {
-      "uid": "c0b9186b-2878-4936-a674-ec41a5a14cd0",
+      "uid": "78678346-0703-4d50-9dde-0ffd05568f09",
       "title": "סדנת השראה קידר דקלה",
       "course_key": null,
       "type": "workshop",
@@ -874,7 +818,7 @@
       "lesson_number": null
     },
     {
-      "uid": "11e98f4b-f331-4d6b-be42-0cbdf8447c66",
+      "uid": "70af49b5-c8ee-42c2-a10d-120f59e0a428",
       "title": "פיתוח סינופסיס לפיצ'ר רוזנברג דני",
       "course_key": null,
       "type": "workshop",
@@ -888,7 +832,7 @@
       "lesson_number": null
     },
     {
-      "uid": "804d6043-276e-4895-93cf-f8e0c571cb70",
+      "uid": "2058578c-a4ab-4edc-83b5-12c568affde4",
       "title": "כתיבה ויזואלית יאיר מתן",
       "course_key": null,
       "type": "workshop",
@@ -902,7 +846,7 @@
       "lesson_number": null
     },
     {
-      "uid": "559fb1b3-8b4d-45d1-a670-78e14f97ec81",
+      "uid": "c8d76ad3-2071-4770-96b2-4f10360d3332",
       "title": "תולדות הקולנוע -5 דבורה ארז",
       "course_key": "film_history",
       "type": "lecture",
@@ -916,7 +860,7 @@
       "lesson_number": 7
     },
     {
-      "uid": "57a727ec-1b65-451f-90af-1946ad38a558",
+      "uid": "cd4ae365-c2a9-4459-9cae-8e4e3f6b77ce",
       "title": "AIכשותף יצירתי - על בינה מלאכותית מרכוס עמרי",
       "course_key": null,
       "type": "lecture",
@@ -930,7 +874,7 @@
       "lesson_number": null
     },
     {
-      "uid": "1f32cff9-e523-4caf-8296-5679af5d1d62",
+      "uid": "d8734dfa-8d69-404e-b86b-7b253a279490",
       "title": "עושים סצינות - מתקדמים הדיה יעל",
       "course_key": "scenes",
       "type": "workshop",
@@ -941,10 +885,10 @@
       "status": "confirmed",
       "is_allday": false,
       "group": "both",
-      "lesson_number": 8
+      "lesson_number": 7
     },
     {
-      "uid": "84ac21b1-b38f-400b-95d8-ef11057ff7d6",
+      "uid": "0c2bd3bd-e123-4802-8289-2957930af16b",
       "title": "פיתוח סידרה ברגר ניר",
       "course_key": null,
       "type": "workshop",
@@ -958,7 +902,7 @@
       "lesson_number": null
     },
     {
-      "uid": "0e8ac51b-76a8-4d29-8a37-004f61b8dd03",
+      "uid": "a4844199-3dba-4b87-bd6d-ab3b9485cc57",
       "title": "ז'אנרים טלוויזיוניים עכשוויים טושה גפלה אופיר",
       "course_key": null,
       "type": "lecture",
@@ -972,7 +916,7 @@
       "lesson_number": null
     },
     {
-      "uid": "013852fa-71a6-432d-b4d5-73677f120ce9",
+      "uid": "4e30bde5-10e3-4a9d-8cc7-91823bd3fbe1",
       "title": "סדנת השראה קידר דקלה",
       "course_key": null,
       "type": "workshop",
@@ -986,7 +930,7 @@
       "lesson_number": null
     },
     {
-      "uid": "85aac959-8413-4c3e-83f1-49f55b7b32f7",
+      "uid": "0598838a-d81d-48d6-a646-373a26a16fda",
       "title": "סיום סמסטר א",
       "course_key": null,
       "type": "special",
@@ -1000,7 +944,7 @@
       "lesson_number": null
     },
     {
-      "uid": "dc496413-79cd-41c9-895a-b60ad110c9e0",
+      "uid": "86a28549-05c4-4366-8fc7-4b7259b002b8",
       "title": "שושן פורים - אין לימודים",
       "course_key": null,
       "type": "special",
